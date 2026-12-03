@@ -2,8 +2,7 @@
 
 **Institución:** Instituto Politécnico Nacional (IPN) — Escuela Superior de Cómputo (ESCOM)  
 **Unidad de Aprendizaje:** Análisis y Diseño de Algoritmos  
-**Autor:** Julio Adrian Milan Huidobro  
-**Lenguaje:** C (Estándar C99)  
+**Lenguaje:** C
 
 ---
 
@@ -17,29 +16,14 @@ Este repositorio contiene la implementación en lenguaje C y el análisis experi
 
 ### Problemas Implementados
 
-* **Problema de la Mochila 0/1 (`src/mochila.c`):** Maximización del valor total de un subconjunto de artículos sin exceder una capacidad máxima $W$.
-* **Problema del Cambio de Monedas (`src/cambio.c`):** Determinación del número mínimo de monedas necesarias para conformar un monto exacto $W$ dado un conjunto de denominaciones.
-* **Subsecuencia Común Más Larga — LCSq (`src/cadenas.c`):** Cálculo de la longitud máxima de una subsecuencia común (no necesariamente contigua) entre dos cadenas $X$ y $Y$.
-* **Subcadena Común Más Larga — LCS (`src/cadenas.c`):** Cálculo de la longitud máxima de una subcadena común contigua entre dos cadenas $X$ y $Y$.
+* **Problema de la Mochila 0/1 (`mochila.c`):** Maximización del valor total de un subconjunto de artículos sin exceder una capacidad máxima $W$.
+* **Problema del Cambio de Monedas (`cambio.c`):** Determinación del número mínimo de monedas necesarias para conformar un monto exacto $W$ dado un conjunto de denominaciones.
+* **Subsecuencia Común Más Larga — LCSq (`cadenas.c`):** Cálculo de la longitud máxima de una subsecuencia común (no necesariamente contigua) entre dos cadenas $X$ y $Y$.
+* **Subcadena Común Más Larga — LCS (`cadenas.c`):** Cálculo de la longitud máxima de una subcadena común contigua entre dos cadenas $X$ y $Y$.
 
 ---
 
-## 2. Estructura del Repositorio
-
-```text
-Practica5-ProgramacionDinamica/
-├── README.md
-├── src/
-│   ├── mochila.c
-│   ├── cambio.c
-│   └── cadenas.c
-└── reporte/
-    └── Reporte_Resultados_Practica5.pdf
-```
-
----
-
-## 3. Requisitos y Compilación
+## 2. Requisitos y Compilación
 
 Para reproducir los tiempos de ejecución y el conteo exacto de llamadas recursivas sin alteraciones por optimización del compilador (como eliminación de recursión de cola o desenrollado de ciclos), se recomienda compilar con la bandera `-O0` utilizando GCC (MinGW en Windows o GCC estándar en Linux):
 
@@ -69,7 +53,7 @@ En sistemas Linux o macOS:
 
 ---
 
-## 4. Diseño de Casos de Prueba
+## 3. Diseño de Casos de Prueba
 
 Cada archivo fuente integra una batería automatizada de pruebas que evalúa la optimalidad global frente a estrategias voraces (*Greedy*), el comportamiento ante casos borde y la escalabilidad computacional:
 
@@ -91,7 +75,7 @@ Cada archivo fuente integra una batería automatizada de pruebas que evalúa la 
 
 ---
 
-## 5. Complejidad Asintótica
+## 4. Complejidad Asintótica
 
 | Problema | Recursividad Ingenua (Tiempo) | Memoización / Tabulación (Tiempo) | Espacio Auxiliar (Tabulación) |
 | :--- | :---: | :---: | :---: |
